@@ -1,9 +1,6 @@
 .venv/
 __pycache__/
 *.py[cod]
-*.db
-*.sqlite
-*.sqlite3
 debug.log
 Ticket_PNR*.pdf
 
