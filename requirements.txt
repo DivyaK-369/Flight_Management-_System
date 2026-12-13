@@ -1,0 +1,6 @@
+matplotlib
+openpyxl
+Pillow
+qrcode
+reportlab
+requests
